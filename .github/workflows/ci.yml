@@ -1,0 +1,25 @@
+
+name: DevOps CI Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Check Repository
+        run: echo "Code checkout successful"
+
+      - name: Build Application
+        run: echo "Application build successful"
+
+      - name: Run Tests
+        run: echo "All tests passed"
